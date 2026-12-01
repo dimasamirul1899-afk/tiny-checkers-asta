@@ -1,5 +1,9 @@
 # Tiny Checkers
 
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
+[![Rank](https://make.fun/badge/tiny-checkers-01-run-20261201/dimasamirul1899-afk/tiny-checkers-asta/rank.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
+[![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/dimasamirul1899-afk/tiny-checkers-asta/reward.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
+
 A checkers engine in one Python file (`main.py`, under 4 KB). It plays 8x8
 English draughts through the make.fun env: `POST /game` serves each game,
 `POST /move` plays a move, and the trial ends when `/game` answers `done`.
